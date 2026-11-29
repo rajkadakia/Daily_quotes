@@ -257,6 +257,8 @@ This repository automatically updates its `README.md` file every 4 days with 1 n
 
 > _If you want to see things just as they are, then you yourself must practice just as you are. — Dogen_
 
+> _You are not one person, but three: The one you think you are; The one others think you are; The one you really are. — Sathya Sai Baba_
+
 - Each quote is inserted into this file just above the marker `<!--QUOTE_END-->`.
 - Each quote insertion is committed separately to simulate 3 contributions.
 
@@ -518,6 +520,8 @@ Quotes are added below this section every 4 days:
 > _Stay curious, keep learning, and never stop growing. — Anonymous_
 
 > _If you want to see things just as they are, then you yourself must practice just as you are. — Dogen_
+
+> _You are not one person, but three: The one you think you are; The one others think you are; The one you really are. — Sathya Sai Baba_
 
 <!--QUOTE_END-->
 
