@@ -263,6 +263,8 @@ This repository automatically updates its `README.md` file every 4 days with 1 n
 
 > _No one can hurt you without your consent. — Eleanor Roosevelt_
 
+> _Stay curious, keep learning, and never stop growing. — Anonymous_
+
 - Each quote is inserted into this file just above the marker `<!--QUOTE_END-->`.
 - Each quote insertion is committed separately to simulate 3 contributions.
 
@@ -530,6 +532,8 @@ Quotes are added below this section every 4 days:
 > _There is no failure except in no longer trying. There is no defeat except from within, no insurmountable barrier except our own inherent weakness of purpose. — Elbert Hubbard_
 
 > _No one can hurt you without your consent. — Eleanor Roosevelt_
+
+> _Stay curious, keep learning, and never stop growing. — Anonymous_
 
 <!--QUOTE_END-->
 
