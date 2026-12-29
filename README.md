@@ -273,6 +273,8 @@ This repository automatically updates its `README.md` file every 4 days with 1 n
 
 > _A hopeless man is a very desperate and dangerous man, almost a dead man. — Robert F. Kennedy_
 
+> _Respect was invented to cover the empty place where love should be. — Leo Tolstoy_
+
 - Each quote is inserted into this file just above the marker `<!--QUOTE_END-->`.
 - Each quote insertion is committed separately to simulate 3 contributions.
 
@@ -550,6 +552,8 @@ Quotes are added below this section every 4 days:
 > _Wise people, even though all laws were abolished, would still lead the same life. — Aristophanes_
 
 > _A hopeless man is a very desperate and dangerous man, almost a dead man. — Robert F. Kennedy_
+
+> _Respect was invented to cover the empty place where love should be. — Leo Tolstoy_
 
 <!--QUOTE_END-->
 
